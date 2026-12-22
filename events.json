@@ -1,0 +1,185 @@
+{
+ "events": [
+  {
+   "id": "winter26",
+   "name": {
+    "en": "New Year Party",
+    "tr": "Yılbaşı Partisi",
+    "de": "Silvesterparty",
+    "es": "Fiesta de Año Nuevo",
+    "fr": "Fête du Nouvel An",
+    "id": "Pesta Tahun Baru",
+    "it": "Festa di Capodanno",
+    "nl": "Nieuwjaarsfeest",
+    "pl": "Impreza noworoczna",
+    "pt": "Festa de Ano-Novo",
+    "ru": "Новогодняя вечеринка",
+    "vi": "Tiệc năm mới"
+   },
+   "start": "2026-12-19",
+   "days": 21,
+   "floor": 6,
+   "cat": 11,
+   "snow": true,
+   "off": false,
+   "prizes": [
+    "fish 20",
+    "heart 1",
+    "wear 23",
+    "fish 30",
+    "item plant",
+    "gem 2",
+    "wear 21",
+    "fish 50",
+    "wear 22",
+    "frame 1",
+    "wear 24",
+    "item bed"
+   ],
+   "vip": [
+    "fish 60",
+    "gem 2",
+    "heart 2",
+    "frame 2",
+    "gem 4",
+    "fish 100",
+    "item sofa",
+    "fish 120",
+    "gem 5",
+    "item tree",
+    "fish 150",
+    "cat 11"
+   ],
+   "look": {
+    "scene": "ny26_room.jpg",
+    "tree": "ny26_tree.png",
+    "token": "ny26_cat.png",
+    "things": [
+     "ny26_cat.png",
+     "ny26_paw.png",
+     "ny26_ginger.png",
+     "ny26_cane.png",
+     "ny26_bell.png",
+     "ny26_snow.png",
+     "ny26_box.png",
+     "ny26_fish.png",
+     "ny26_cat.png",
+     "ny26_paw.png",
+     "ny26_bell.png",
+     "ny26_star.png"
+    ],
+    "spots": [0.392, 0.784, 0.634, 0.798, 0.196, 0.755, 0.825, 0.748, 0.299, 0.622, 0.521, 0.648, 0.727, 0.612, 0.402, 0.486, 0.624, 0.473, 0.454, 0.347, 0.572, 0.237, 0.5, -0.028],
+    "card": "#1b1d5c",
+    "accent": "#ffd98a",
+    "bar": "#e0444c",
+    "hat": 21,
+    "friend": 3,
+    "friendHat": 22,
+    "tip": {
+     "en": "Win floors to collect ornaments and decorate the tree!",
+     "tr": "Kat bitir, süs topla, ağacı süsle!",
+     "de": "Schaffe Etagen, sammle Schmuck und schmücke den Baum!",
+     "es": "¡Supera pisos, reúne adornos y decora el árbol!",
+     "fr": "Réussis des étages, gagne des décorations et orne le sapin !",
+     "id": "Selesaikan lantai, kumpulkan hiasan, dan hiasi pohonnya!",
+     "it": "Supera i piani, raccogli addobbi e decora l'albero!",
+     "nl": "Haal verdiepingen, verzamel versiering en versier de boom!",
+     "pl": "Przechodź piętra, zbieraj ozdoby i ubierz choinkę!",
+     "pt": "Vença andares, junte enfeites e decore a árvore!",
+     "ru": "Проходи этажи, собирай игрушки и наряжай ёлку!",
+     "vi": "Vượt tầng, gom đồ trang trí và trang hoàng cây thông!"
+    }
+   }
+  }
+ ],
+ "wear": [
+  {
+   "id": 21,
+   "kind": "hat",
+   "wide": 2.2,
+   "seat": 0.5,
+   "curve": 0,
+   "rim": [0.167, 0.307, 0.277, 0.605, 0.388, 0.855, 0.5, 0.968, 0.612, 0.985, 0.723, 0.917, 0.833, 0.758, 0.944, 0.617, 0.562, 0.994],
+   "name": {
+    "en": "New Year Hat",
+    "tr": "Yılbaşı Şapkası",
+    "de": "Neujahrsmütze",
+    "es": "Gorro de Año Nuevo",
+    "fr": "Bonnet du Nouvel An",
+    "id": "Topi Tahun Baru",
+    "it": "Berretto di Capodanno",
+    "nl": "Nieuwjaarsmuts",
+    "pl": "Czapka noworoczna",
+    "pt": "Gorro de Ano-Novo",
+    "ru": "Новогодний колпак",
+    "vi": "Mũ năm mới"
+   }
+  },
+  {
+   "id": 22,
+   "kind": "hat",
+   "wide": 1.08,
+   "seat": 0.66,
+   "curve": 0.02,
+   "rim": [0.057, 0.265, 0.168, 0.296, 0.278, 0.493, 0.389, 0.962, 0.5, 0.982, 0.611, 0.947, 0.722, 0.48, 0.832, 0.294, 0.943, 0.257, 0.449, 0.991],
+   "name": {
+    "en": "Party Cone",
+    "tr": "Parti Külahı",
+    "de": "Partyhut",
+    "es": "Gorrito de fiesta",
+    "fr": "Chapeau de fête",
+    "id": "Topi Pesta",
+    "it": "Cappellino da festa",
+    "nl": "Feesthoedje",
+    "pl": "Czapeczka imprezowa",
+    "pt": "Chapéu de festa",
+    "ru": "Праздничный колпачок",
+    "vi": "Mũ chóp tiệc"
+   }
+  },
+  {
+   "id": 23,
+   "kind": "collar",
+   "wide": 1.34,
+   "seat": 0.34,
+   "curve": 0,
+   "rim": [],
+   "name": {
+    "en": "Jingle Collar",
+    "tr": "Zilli Tasma",
+    "de": "Glöckchenhalsband",
+    "es": "Collar con cascabeles",
+    "fr": "Collier à grelots",
+    "id": "Kalung Lonceng",
+    "it": "Collare con sonagli",
+    "nl": "Belletjeshalsband",
+    "pl": "Obroża z dzwoneczkami",
+    "pt": "Coleira de guizos",
+    "ru": "Ошейник с бубенцами",
+    "vi": "Vòng cổ chuông"
+   }
+  },
+  {
+   "id": 24,
+   "kind": "glasses",
+   "wide": 1.12,
+   "seat": 0,
+   "curve": 0,
+   "rim": [],
+   "name": {
+    "en": "Star Glasses",
+    "tr": "Yıldız Gözlük",
+    "de": "Sternenbrille",
+    "es": "Gafas de estrellas",
+    "fr": "Lunettes étoiles",
+    "id": "Kacamata Bintang",
+    "it": "Occhiali a stella",
+    "nl": "Sterrenbril",
+    "pl": "Okulary gwiazdki",
+    "pt": "Óculos de estrela",
+    "ru": "Очки-звёзды",
+    "vi": "Kính ngôi sao"
+   }
+  }
+ ]
+}
